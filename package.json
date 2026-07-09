@@ -3,7 +3,7 @@
   "displayName": "Maven Helper",
   "description": "Maven dependency advisor inside VS Code: version lookup, conflict detection, JDK compatibility, smart recommendations ? all from pom.xml",
   "version": "1.0.0",
-  "publisher": "lll",
+  "publisher": "lry",
   "engines": {
     "vscode": "^1.85.0"
   },
