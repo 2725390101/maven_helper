@@ -1,0 +1,14 @@
+﻿.vscode/**
+.vscode-test/**
+src/**
+node_modules/**
+out/**/*.js.map
+out/**/*.ts
+test-demo/**
+test-pom-jdk17.xml
+test_encoding.txt
+gen_icon.js
+pom.xml
+*.vsix
+.gitignore
+tsconfig.json

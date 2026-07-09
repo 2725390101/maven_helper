@@ -1,0 +1,8 @@
+﻿node_modules/
+out/
+*.vsix
+*.vsixmanifest
+pom.xml
+test_encoding.txt
+gen_icon.js
+test-demo/

@@ -1,0 +1,62 @@
+{
+  "name": "maven-helper",
+  "displayName": "Maven Helper",
+  "description": "Maven dependency advisor inside VS Code: version lookup, conflict detection, JDK compatibility, smart recommendations ? all from pom.xml",
+  "version": "1.0.0",
+  "publisher": "lll",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Linters"
+  ],
+  "activationEvents": [
+    "onLanguage:xml",
+    "workspaceContains:**/pom.xml",
+    "onCommand:maven-helper.showVersions",
+    "onCommand:maven-helper.showDependencyTree",
+    "onCommand:maven-helper.checkJdk",
+    "onCommand:maven-helper.recommendVersion"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "maven-helper.showVersions",
+        "title": "Maven Helper: 查看依赖的所有版本"
+      },
+      {
+        "command": "maven-helper.showDependencyTree",
+        "title": "Maven Helper: 查看依赖树"
+      },
+      {
+        "command": "maven-helper.checkJdk",
+        "title": "Maven Helper: 检查 JDK 兼容性"
+      },
+      {
+        "command": "maven-helper.recommendVersion",
+        "title": "Maven Helper: 智能推荐最佳版本"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.9.2",
+    "typescript": "^5.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lll/maven-helper"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "canvas": "^3.2.3"
+  }
+}
